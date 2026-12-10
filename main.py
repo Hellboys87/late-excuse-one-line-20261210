@@ -9,7 +9,7 @@ defaulting to /output.
 import os
 from pathlib import Path
 
-EXCUSE = "Sorry I'm late — my bed filed for custody this morning, and it won."
+EXCUSE = "Sorry I'm late — my bed filed for custody of me this morning, and my alarm clock was the judge."
 
 
 def main() -> None:
